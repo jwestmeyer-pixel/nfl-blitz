@@ -1,0 +1,5 @@
+{
+  "name": "NFL Blitz Predictor",
+  "description": "A live NFL play prediction game where you earn points to customize your pro-athlete avatar by calling real-time game outcomes.",
+  "requestFramePermissions": []
+}
